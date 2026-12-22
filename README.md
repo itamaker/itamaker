@@ -6,34 +6,32 @@
 
 ### 🧩 [Skills](https://github.com/itamaker/skills)
 
-All my agent skills for Codex and Claude Code.
-
-- [**Shipyard**](https://github.com/itamaker/skills/tree/main/skills/dev/shipyard) - Coordinate Codex and Claude with scoped tests, model routing, CI acceptance, and safe branch cleanup.
-- [**pdf-study-annotator**](https://github.com/itamaker/skills/tree/main/skills/dev/pdf-study-annotator) - Turn PDFs into study copies with concept highlights, bilingual notes, and writing patterns.
-- [**bp**](https://github.com/itamaker/skills/tree/main/skills/dev/bp) - Open apps, sites and files on macOS or Linux from saved nicknames, run tasks across apps, and learn new shortcuts as you work.
-- [**remote-browser**](https://github.com/itamaker/skills/tree/main/skills/web/remote-browser) - Run a cloud browser on your Cloudflare account for JavaScript pages and manual logins.
-- [**webpage-to-pdf**](https://github.com/itamaker/skills/tree/main/skills/web/webpage-to-pdf) - Save a live webpage as a PDF, pixel-exact or with searchable text.
-- [**go-workspace-skill**](https://github.com/itamaker/skills/tree/main/skills/dev/go-workspace-skill) - Sync, build, and test a multi-repo Go workspace from one config file.
-- [**stitch**](https://github.com/itamaker/skills/tree/main/skills/web/stitch) - Generate and edit Google Stitch designs and turn them into app code.
-- [**runlens**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/runlens) - Find failures, flaky tools, and latency outliers in agent JSONL traces.
-- [**ragcheck**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/ragcheck) - Score retrieval runs with precision, recall, MRR, MAP, and nDCG@k, and check answers by word overlap.
-- [**promptdeck**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/promptdeck) - Render prompt templates, expand variant matrices, and rank scored variants.
-- [**datasetlint**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/datasetlint) - Audit JSONL datasets for duplicates, train/eval leakage, and label conflicts.
+- [**Shipyard**](https://github.com/itamaker/skills/tree/main/skills/dev/shipyard) — Multi-agent development orchestration.
+- [**pdf-study-annotator**](https://github.com/itamaker/skills/tree/main/skills/dev/pdf-study-annotator) — Intelligent PDF study annotations.
+- [**bp**](https://github.com/itamaker/skills/tree/main/skills/dev/bp) — Personal shortcuts and automation.
+- [**remote-browser**](https://github.com/itamaker/skills/tree/main/skills/web/remote-browser) — Cloud browser powered by Cloudflare.
+- [**webpage-to-pdf**](https://github.com/itamaker/skills/tree/main/skills/web/webpage-to-pdf) — Convert webpages to PDFs.
+- [**go-workspace-skill**](https://github.com/itamaker/skills/tree/main/skills/dev/go-workspace-skill) — Multi-repo Go workspace management.
+- [**stitch**](https://github.com/itamaker/skills/tree/main/skills/web/stitch) — Google Stitch design to code.
+- [**runlens**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/runlens) — Agent trace analysis.
+- [**ragcheck**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/ragcheck) — RAG evaluation and benchmarking.
+- [**promptdeck**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/promptdeck) — Prompt testing and optimization.
+- [**datasetlint**](https://github.com/itamaker/skills/tree/main/skills/agent-tooling/datasetlint) — Dataset quality checks.
 
 ### 🛠️ Dev Tooling
 
-- [**gauth2apple**](https://github.com/itamaker/gauth2apple) - A tool that splits a Google Authenticator export QR code into individual otpauth:// QR codes for Apple Passwords.
-- [**workspace**](https://github.com/itamaker/workspace) - A Makefile-driven workspace for syncing and managing my project repos.
-- [**homebrew-tap**](https://github.com/itamaker/homebrew-tap) - A Homebrew tap for casks maintained and shipped under my namespace.
-- [**go-chrome-ai**](https://github.com/itamaker/go-chrome-ai) - A cross-platform Chrome profile patcher written in Go, with CLI and GUI modes, that enables Chrome AI features such as Ask Gemini and can block silent Gemini Nano downloads.
-- [**dotfiles**](https://github.com/itamaker/dotfiles) - A chezmoi-managed personal dotfiles repo for Neovim, Starship, and reproducible local setup.
+- [**gauth2apple**](https://github.com/itamaker/gauth2apple) — Google Authenticator to Apple Passwords.
+- [**workspace**](https://github.com/itamaker/workspace) — Multi-repository workspace management.
+- [**homebrew-tap**](https://github.com/itamaker/homebrew-tap) — Personal Homebrew tap.
+- [**go-chrome-ai**](https://github.com/itamaker/go-chrome-ai) — Enable Chrome AI features.
+- [**dotfiles**](https://github.com/itamaker/dotfiles) — Personal development environment.
 
 ### 🎙️ Speech, Audio & Research
 
-- [**kitten-asr-go**](https://github.com/itamaker/kitten-asr-go) - A Go implementation of KittenML's lightweight ONNX ASR models for speech-to-text.
-- [**kitten-tts-go**](https://github.com/itamaker/kitten-tts-go) - A Go implementation of KittenTTS, a lightweight ONNX text-to-speech engine.
-- [**delta**](https://github.com/Delta-ML/delta) - An end-to-end, TensorFlow-based deep learning platform for training and deploying natural language and speech models.
-- [**dstc9**](https://github.com/itamaker/dstc9) - DSTC9 dialog-system challenge code, experiments, and related research work.
+- [**kitten-asr-go**](https://github.com/itamaker/kitten-asr-go) — Lightweight speech recognition in Go.
+- [**kitten-tts-go**](https://github.com/itamaker/kitten-tts-go) — Lightweight speech synthesis in Go.
+- [**delta**](https://github.com/Delta-ML/delta) — Deep learning for speech and NLP.
+- [**dstc9**](https://github.com/itamaker/dstc9) — Dialogue system research.
 
 ## About
 
